@@ -1,0 +1,267 @@
+{
+  "detection_rate_percent": 93.33333333333333,
+  "false_positive_rate_percent": 0.0,
+  "avg_latency_ms": 0.2755,
+  "logs": [
+    {
+      "id": "FLOW-01",
+      "category": "Static C2",
+      "flagged": true,
+      "reason": "Static C2 Beacon Detected (Jitter=0.0028, SizeStd=0.8B)",
+      "metrics": {
+        "normalized_domain": "cdn-update.cloudsync.net",
+        "subdomain_entropy": 3.122,
+        "subdomain_length": 10,
+        "iat_jitter_ratio": 0.0028,
+        "packet_size_stdev": 0.82
+      }
+    },
+    {
+      "id": "FLOW-02",
+      "category": "Static C2",
+      "flagged": true,
+      "reason": "Static C2 Beacon Detected (Jitter=0.0056, SizeStd=0.8B)",
+      "metrics": {
+        "normalized_domain": "api.telemetry-metrics.org",
+        "subdomain_entropy": 1.585,
+        "subdomain_length": 3,
+        "iat_jitter_ratio": 0.0056,
+        "packet_size_stdev": 0.82
+      }
+    },
+    {
+      "id": "FLOW-03",
+      "category": "Static C2",
+      "flagged": true,
+      "reason": "Static C2 Beacon Detected (Jitter=0.0043, SizeStd=0.8B)",
+      "metrics": {
+        "normalized_domain": "ms-edge-update.com",
+        "subdomain_entropy": 3.182,
+        "subdomain_length": 14,
+        "iat_jitter_ratio": 0.0043,
+        "packet_size_stdev": 0.82
+      }
+    },
+    {
+      "id": "FLOW-04",
+      "category": "Static C2",
+      "flagged": true,
+      "reason": "Static C2 Beacon Detected (Jitter=0.0009, SizeStd=0.0B)",
+      "metrics": {
+        "normalized_domain": "auth.github-assets-cdn.io",
+        "subdomain_entropy": 2.0,
+        "subdomain_length": 4,
+        "iat_jitter_ratio": 0.0009,
+        "packet_size_stdev": 0.0
+      }
+    },
+    {
+      "id": "FLOW-05",
+      "category": "Static C2",
+      "flagged": true,
+      "reason": "Static C2 Beacon Detected (Jitter=0.0052, SizeStd=0.8B)",
+      "metrics": {
+        "normalized_domain": "healthcheck.aws-east.net",
+        "subdomain_entropy": 2.664,
+        "subdomain_length": 11,
+        "iat_jitter_ratio": 0.0052,
+        "packet_size_stdev": 0.82
+      }
+    },
+    {
+      "id": "FLOW-06",
+      "category": "Jitter C2",
+      "flagged": true,
+      "reason": "Jitter-Evading C2 Beacon Detected (Jitter=0.1052, SizeStd=5.9B)",
+      "metrics": {
+        "normalized_domain": "cdn-node4.akamai-edge.net",
+        "subdomain_entropy": 2.725,
+        "subdomain_length": 9,
+        "iat_jitter_ratio": 0.1052,
+        "packet_size_stdev": 5.89
+      }
+    },
+    {
+      "id": "FLOW-07",
+      "category": "Jitter C2",
+      "flagged": true,
+      "reason": "Jitter-Evading C2 Beacon Detected (Jitter=0.0806, SizeStd=5.7B)",
+      "metrics": {
+        "normalized_domain": "metrics.cloud-telemetry.io",
+        "subdomain_entropy": 2.807,
+        "subdomain_length": 7,
+        "iat_jitter_ratio": 0.0806,
+        "packet_size_stdev": 5.66
+      }
+    },
+    {
+      "id": "FLOW-08",
+      "category": "Jitter C2",
+      "flagged": true,
+      "reason": "Jitter-Evading C2 Beacon Detected (Jitter=0.1056, SizeStd=4.5B)",
+      "metrics": {
+        "normalized_domain": "push.notify-service.org",
+        "subdomain_entropy": 2.0,
+        "subdomain_length": 4,
+        "iat_jitter_ratio": 0.1056,
+        "packet_size_stdev": 4.46
+      }
+    },
+    {
+      "id": "FLOW-09",
+      "category": "Jitter C2",
+      "flagged": true,
+      "reason": "Jitter-Evading C2 Beacon Detected (Jitter=0.0586, SizeStd=5.7B)",
+      "metrics": {
+        "normalized_domain": "cdn-static-assets.com",
+        "subdomain_entropy": 2.984,
+        "subdomain_length": 17,
+        "iat_jitter_ratio": 0.0586,
+        "packet_size_stdev": 5.66
+      }
+    },
+    {
+      "id": "FLOW-10",
+      "category": "Jitter C2",
+      "flagged": true,
+      "reason": "Jitter-Evading C2 Beacon Detected (Jitter=0.0663, SizeStd=4.5B)",
+      "metrics": {
+        "normalized_domain": "status.api-gateway.net",
+        "subdomain_entropy": 1.918,
+        "subdomain_length": 6,
+        "iat_jitter_ratio": 0.0663,
+        "packet_size_stdev": 4.46
+      }
+    },
+    {
+      "id": "FLOW-11",
+      "category": "DNS Tunneling",
+      "flagged": true,
+      "reason": "DNS Tunneling Detected (Entropy=3.82, Len=32)",
+      "metrics": {
+        "normalized_domain": "a9f82c10e7b4d91a8f0c3b2e19d8a7c6.exfil-gw.net",
+        "subdomain_entropy": 3.82,
+        "subdomain_length": 32,
+        "iat_jitter_ratio": 1.1071,
+        "packet_size_stdev": 4.67
+      }
+    },
+    {
+      "id": "FLOW-12",
+      "category": "DNS Tunneling",
+      "flagged": true,
+      "reason": "DNS Tunneling Detected (Entropy=4.60, Len=32)",
+      "metrics": {
+        "normalized_domain": "7x9k2m8p4q1w6z3v5n0b8c7d2f4g6h8j.tunnel-ops.org",
+        "subdomain_entropy": 4.601,
+        "subdomain_length": 32,
+        "iat_jitter_ratio": 0.8301,
+        "packet_size_stdev": 4.55
+      }
+    },
+    {
+      "id": "FLOW-13",
+      "category": "DNS Tunneling",
+      "flagged": true,
+      "reason": "DNS Tunneling Detected (Entropy=3.91, Len=32)",
+      "metrics": {
+        "normalized_domain": "d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9.c2-dns.xyz",
+        "subdomain_entropy": 3.906,
+        "subdomain_length": 32,
+        "iat_jitter_ratio": 0.7522,
+        "packet_size_stdev": 1.41
+      }
+    },
+    {
+      "id": "FLOW-14",
+      "category": "DNS Tunneling",
+      "flagged": true,
+      "reason": "DNS Tunneling Detected (Entropy=4.62, Len=32)",
+      "metrics": {
+        "normalized_domain": "q1w2e3r4t5y6u7i8o9p0a1s2d3f4g5h6.shadow-net.io",
+        "subdomain_entropy": 4.625,
+        "subdomain_length": 32,
+        "iat_jitter_ratio": 0.7389,
+        "packet_size_stdev": 1.87
+      }
+    },
+    {
+      "id": "FLOW-15",
+      "category": "DNS Tunneling",
+      "flagged": false,
+      "reason": "Benign Encrypted Traffic",
+      "metrics": {
+        "normalized_domain": "stealth-drop.com",
+        "subdomain_entropy": 3.418,
+        "subdomain_length": 12,
+        "iat_jitter_ratio": 0.9707,
+        "packet_size_stdev": 1.41
+      }
+    },
+    {
+      "id": "FLOW-16",
+      "category": "Normal HTTPS",
+      "flagged": false,
+      "reason": "Benign Encrypted Traffic",
+      "metrics": {
+        "normalized_domain": "google.com",
+        "subdomain_entropy": 1.918,
+        "subdomain_length": 6,
+        "iat_jitter_ratio": 1.3781,
+        "packet_size_stdev": 533.48
+      }
+    },
+    {
+      "id": "FLOW-17",
+      "category": "Normal HTTPS",
+      "flagged": false,
+      "reason": "Benign Encrypted Traffic",
+      "metrics": {
+        "normalized_domain": "trustlab.iitb.ac.in",
+        "subdomain_entropy": 2.75,
+        "subdomain_length": 8,
+        "iat_jitter_ratio": 1.363,
+        "packet_size_stdev": 498.21
+      }
+    },
+    {
+      "id": "FLOW-18",
+      "category": "Normal HTTPS",
+      "flagged": false,
+      "reason": "Benign Encrypted Traffic",
+      "metrics": {
+        "normalized_domain": "github.com",
+        "subdomain_entropy": 2.585,
+        "subdomain_length": 6,
+        "iat_jitter_ratio": 1.3686,
+        "packet_size_stdev": 496.05
+      }
+    },
+    {
+      "id": "FLOW-19",
+      "category": "Normal HTTPS",
+      "flagged": false,
+      "reason": "Benign Encrypted Traffic",
+      "metrics": {
+        "normalized_domain": "youtube.com",
+        "subdomain_entropy": 2.522,
+        "subdomain_length": 7,
+        "iat_jitter_ratio": 1.2507,
+        "packet_size_stdev": 396.99
+      }
+    },
+    {
+      "id": "FLOW-20",
+      "category": "Normal HTTPS",
+      "flagged": false,
+      "reason": "Benign Encrypted Traffic",
+      "metrics": {
+        "normalized_domain": "google.com",
+        "subdomain_entropy": 1.918,
+        "subdomain_length": 6,
+        "iat_jitter_ratio": 1.3412,
+        "packet_size_stdev": 386.76
+      }
+    }
+  ]
+}
