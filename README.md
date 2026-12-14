@@ -42,14 +42,14 @@ Version 3 (V3) — DGA Domain Entropy & TLS ClientHello (JA3) Fingerprinting
 
 ## Benchmark Results (V3.0)
 
+| Metric | Result | Notes |
+| :--- | :---: | :--- |
+| **Malware Detection Rate (TPR)** | **94.4%** (17/18) | Catches Static C2, Jitter C2, DNS Tunneling, and DGA + TLS JA3 |
+| **False Positive Rate (FPR)** | **0.0%** (0/5) | Zero false alerts on normal human HTTPS traffic |
+| **Avg Per-Flow Latency** | **0.1897 ms** | Real-time inline wire-speed telemetry |
 
-Metric	Result	Notes
-Malware Detection Rate (TPR)
-	94.4% (17/18)	Catches 5/5 Static C2, 5/5 Jitter C2, 4/5 DNS Tunneling, and 3/3 DGA + TLS JA3 flows
-False Positive Rate (FPR)
-	0.0% (0/5)	Zero false alerts on normal human HTTPS traffic (google.com, github.com, trustlab.iitb.ac.in)
-Avg Per-Flow Latency
-	0.1897 ms	Real-time inline wire-speed telemetry
+![GhostBeacon-TLS Chart](detection_chart.png)
+
 
 
 
