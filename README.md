@@ -21,19 +21,19 @@ GhostBeacon-TLS is a lightweight network security analytics engine that detects 
 ## Version Evolution (V1 to V3)
 
 
-Version 1 (V1) — Static Beacon & DNS Entropy Baseline
+### Version 1 (V1) — Static Beacon & DNS Entropy Baseline
 
 • Built the initial flow-metadata analyzer (detector_engine.py) detecting strict periodic C2 heartbeats and high-entropy DNS tunneling subdomains without payload decryption.
 
 
-Version 2 (V2) — Jitter-Evading C2 & URL Prefix Normalization
+### Version 2 (V2) — Jitter-Evading C2 & URL Prefix Normalization
 
 • Added normalize_domain() so http:// and https:// prefixes do not distort subdomain entropy calculations.
 
 • Relaxed IAT jitter thresholds (jitter_ratio < 0.20) paired with packet-size standard deviation (< 25.0B) to catch ±10–15% randomized jitter-evading C2 beacons.
 
 
-Version 3 (V3) — DGA Domain Entropy & TLS ClientHello (JA3) Fingerprinting
+### Version 3 (V3) — DGA Domain Entropy & TLS ClientHello (JA3) Fingerprinting
 
 • Added is_anomalous_ja3() and Rule C in detector_engine.py to catch short DGA malware domains (x9k2p7q8z4.com) that randomize packet timing and byte sizes to evade beacon rules, using non-standard TLS ClientHello cipher-suite fingerprints.
 
