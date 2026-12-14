@@ -15,10 +15,15 @@ def run_benchmark():
     latencies_ms = []
     logs = []
 
-    print("Running GhostBeacon-TLS Encrypted Traffic Benchmark...\n")
+    print("Running GhostBeacon-TLS v3.0 Encrypted Traffic Benchmark...\n")
     for fl in flows:
         t0 = time.perf_counter()
-        is_mal, reason, metrics = analyze_flow(fl["domain"], fl["timestamps"], fl["packet_sizes"])
+        is_mal, reason, metrics = analyze_flow(
+            fl["domain"],
+            fl["timestamps"],
+            fl["packet_sizes"],
+            ja3_string=fl.get("ja3_string")
+        )
         t1 = time.perf_counter()
         latencies_ms.append((t1 - t0) * 1000)
 
@@ -44,7 +49,7 @@ def run_benchmark():
     bars = plt.bar(labels, vals, color=["#2ecc71", "#e74c3c"], width=0.45)
     plt.ylim(0, 115)
     plt.ylabel("Percentage (%)")
-    plt.title(f"GhostBeacon-TLS Encrypted Traffic Analysis (Latency: {avg_lat:.4f} ms)")
+    plt.title(f"GhostBeacon-TLS (V3.0) Encrypted Traffic Analysis (Latency: {avg_lat:.4f} ms)")
     for b, v in zip(bars, vals):
         plt.text(b.get_x() + b.get_width()/2, v + 2, f"{v:.1f}%", ha="center", fontweight="bold")
     plt.tight_layout()

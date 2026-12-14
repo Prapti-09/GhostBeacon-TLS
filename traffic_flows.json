@@ -331,6 +331,75 @@
   },
   {
     "id": "FLOW-16",
+    "type": "malicious",
+    "category": "DGA + TLS JA3",
+    "domain": "x9k2p7q8z4.com",
+    "timestamps": [
+      0.0,
+      4.2,
+      11.9,
+      25.1,
+      31.4,
+      48.0
+    ],
+    "packet_sizes": [
+      140,
+      890,
+      310,
+      1200,
+      450,
+      980
+    ],
+    "ja3_string": "771,47-53-5-10"
+  },
+  {
+    "id": "FLOW-17",
+    "type": "malicious",
+    "category": "DGA + TLS JA3",
+    "domain": "m4v8n2c6w1q9.net",
+    "timestamps": [
+      0.0,
+      2.1,
+      9.8,
+      14.3,
+      29.7,
+      41.2
+    ],
+    "packet_sizes": [
+      220,
+      640,
+      180,
+      1100,
+      390,
+      850
+    ],
+    "ja3_string": "769,49171-49172-47-53"
+  },
+  {
+    "id": "FLOW-18",
+    "type": "malicious",
+    "category": "DGA + TLS JA3",
+    "domain": "https://r7t3y9u5i2o8.org",
+    "timestamps": [
+      0.0,
+      6.4,
+      15.2,
+      22.8,
+      38.5,
+      52.1
+    ],
+    "packet_sizes": [
+      310,
+      920,
+      270,
+      1340,
+      510,
+      760
+    ],
+    "ja3_string": "771,49161-49162-10"
+  },
+  {
+    "id": "FLOW-19",
     "type": "benign",
     "category": "Normal HTTPS",
     "domain": "https://google.com",
@@ -349,10 +418,11 @@
       1420,
       890,
       210
-    ]
+    ],
+    "ja3_string": "771,4865-4866-4867-49195"
   },
   {
-    "id": "FLOW-17",
+    "id": "FLOW-20",
     "type": "benign",
     "category": "Normal HTTPS",
     "domain": "trustlab.iitb.ac.in",
@@ -371,10 +441,11 @@
       290,
       1150,
       640
-    ]
+    ],
+    "ja3_string": "771,4865-4866-4867-49199"
   },
   {
-    "id": "FLOW-18",
+    "id": "FLOW-21",
     "type": "benign",
     "category": "Normal HTTPS",
     "domain": "github.com",
@@ -393,10 +464,11 @@
       510,
       1290,
       340
-    ]
+    ],
+    "ja3_string": "771,4865-4866-4867-49195"
   },
   {
-    "id": "FLOW-19",
+    "id": "FLOW-22",
     "type": "benign",
     "category": "Normal HTTPS",
     "domain": "https://youtube.com",
@@ -415,10 +487,11 @@
       480,
       1420,
       920
-    ]
+    ],
+    "ja3_string": "771,49195-49199-4865"
   },
   {
-    "id": "FLOW-20",
+    "id": "FLOW-23",
     "type": "benign",
     "category": "Normal HTTPS",
     "domain": "https://google.com",
@@ -437,6 +510,7 @@
       1390,
       460,
       1120
-    ]
+    ],
+    "ja3_string": "771,4865-4866-4867-49195"
   }
 ]
