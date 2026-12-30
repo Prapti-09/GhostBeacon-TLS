@@ -1,7 +1,7 @@
 {
-  "detection_rate_percent": 94.44444444444444,
+  "detection_rate_percent": 100.0,
   "false_positive_rate_percent": 0.0,
-  "avg_latency_ms": 0.1897,
+  "avg_latency_ms": 0.1787,
   "logs": [
     {
       "id": "FLOW-01",
@@ -12,6 +12,8 @@
         "normalized_domain": "cdn-update.cloudsync.net",
         "subdomain_entropy": 3.122,
         "subdomain_length": 10,
+        "bigram_rarity": 0.375,
+        "query_rate_hz": 0.24,
         "iat_jitter_ratio": 0.0028,
         "packet_size_stdev": 0.82,
         "ja3_anomaly": false
@@ -26,6 +28,8 @@
         "normalized_domain": "api.telemetry-metrics.org",
         "subdomain_entropy": 1.585,
         "subdomain_length": 3,
+        "bigram_rarity": 0.0,
+        "query_rate_hz": 0.12,
         "iat_jitter_ratio": 0.0056,
         "packet_size_stdev": 0.82,
         "ja3_anomaly": false
@@ -40,6 +44,8 @@
         "normalized_domain": "ms-edge-update.com",
         "subdomain_entropy": 3.182,
         "subdomain_length": 14,
+        "bigram_rarity": 0.455,
+        "query_rate_hz": 0.4,
         "iat_jitter_ratio": 0.0043,
         "packet_size_stdev": 0.82,
         "ja3_anomaly": false
@@ -54,6 +60,8 @@
         "normalized_domain": "auth.github-assets-cdn.io",
         "subdomain_entropy": 2.0,
         "subdomain_length": 4,
+        "bigram_rarity": 0.667,
+        "query_rate_hz": 0.08,
         "iat_jitter_ratio": 0.0009,
         "packet_size_stdev": 0.0,
         "ja3_anomaly": false
@@ -68,6 +76,8 @@
         "normalized_domain": "healthcheck.aws-east.net",
         "subdomain_entropy": 2.664,
         "subdomain_length": 11,
+        "bigram_rarity": 0.4,
+        "query_rate_hz": 0.48,
         "iat_jitter_ratio": 0.0052,
         "packet_size_stdev": 0.82,
         "ja3_anomaly": false
@@ -82,6 +92,8 @@
         "normalized_domain": "cdn-node4.akamai-edge.net",
         "subdomain_entropy": 2.725,
         "subdomain_length": 9,
+        "bigram_rarity": 0.667,
+        "query_rate_hz": 0.232,
         "iat_jitter_ratio": 0.1052,
         "packet_size_stdev": 5.89,
         "ja3_anomaly": false
@@ -96,6 +108,8 @@
         "normalized_domain": "metrics.cloud-telemetry.io",
         "subdomain_entropy": 2.807,
         "subdomain_length": 7,
+        "bigram_rarity": 0.5,
+        "query_rate_hz": 0.12,
         "iat_jitter_ratio": 0.0806,
         "packet_size_stdev": 5.66,
         "ja3_anomaly": false
@@ -110,6 +124,8 @@
         "normalized_domain": "push.notify-service.org",
         "subdomain_entropy": 2.0,
         "subdomain_length": 4,
+        "bigram_rarity": 1.0,
+        "query_rate_hz": 0.288,
         "iat_jitter_ratio": 0.1056,
         "packet_size_stdev": 4.46,
         "ja3_anomaly": false
@@ -124,6 +140,8 @@
         "normalized_domain": "cdn-static-assets.com",
         "subdomain_entropy": 2.984,
         "subdomain_length": 17,
+        "bigram_rarity": 0.5,
+        "query_rate_hz": 0.109,
         "iat_jitter_ratio": 0.0586,
         "packet_size_stdev": 5.66,
         "ja3_anomaly": false
@@ -138,6 +156,8 @@
         "normalized_domain": "status.api-gateway.net",
         "subdomain_entropy": 1.918,
         "subdomain_length": 6,
+        "bigram_rarity": 0.6,
+        "query_rate_hz": 0.189,
         "iat_jitter_ratio": 0.0663,
         "packet_size_stdev": 4.46,
         "ja3_anomaly": false
@@ -152,6 +172,8 @@
         "normalized_domain": "a9f82c10e7b4d91a8f0c3b2e19d8a7c6.exfil-gw.net",
         "subdomain_entropy": 3.82,
         "subdomain_length": 32,
+        "bigram_rarity": 0.615,
+        "query_rate_hz": 1.0,
         "iat_jitter_ratio": 1.1071,
         "packet_size_stdev": 4.67,
         "ja3_anomaly": false
@@ -166,6 +188,8 @@
         "normalized_domain": "7x9k2m8p4q1w6z3v5n0b8c7d2f4g6h8j.tunnel-ops.org",
         "subdomain_entropy": 4.601,
         "subdomain_length": 32,
+        "bigram_rarity": 0.933,
+        "query_rate_hz": 0.545,
         "iat_jitter_ratio": 0.8301,
         "packet_size_stdev": 4.55,
         "ja3_anomaly": false
@@ -180,6 +204,8 @@
         "normalized_domain": "d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9.c2-dns.xyz",
         "subdomain_entropy": 3.906,
         "subdomain_length": 32,
+        "bigram_rarity": 0.667,
+        "query_rate_hz": 0.69,
         "iat_jitter_ratio": 0.7522,
         "packet_size_stdev": 1.41,
         "ja3_anomaly": false
@@ -194,6 +220,8 @@
         "normalized_domain": "q1w2e3r4t5y6u7i8o9p0a1s2d3f4g5h6.shadow-net.io",
         "subdomain_entropy": 4.625,
         "subdomain_length": 32,
+        "bigram_rarity": 0.733,
+        "query_rate_hz": 0.5,
         "iat_jitter_ratio": 0.7389,
         "packet_size_stdev": 1.87,
         "ja3_anomaly": false
@@ -202,12 +230,14 @@
     {
       "id": "FLOW-15",
       "category": "DNS Tunneling",
-      "flagged": false,
-      "reason": "Benign Encrypted Traffic",
+      "flagged": true,
+      "reason": "Low-Entropy DNS Tunnel Burst Detected (Rate=0.77Hz, SizeStd=1.4B)",
       "metrics": {
         "normalized_domain": "stealth-drop.com",
         "subdomain_entropy": 3.418,
         "subdomain_length": 12,
+        "bigram_rarity": 0.2,
+        "query_rate_hz": 0.769,
         "iat_jitter_ratio": 0.9707,
         "packet_size_stdev": 1.41,
         "ja3_anomaly": false
@@ -222,6 +252,8 @@
         "normalized_domain": "x9k2p7q8z4.com",
         "subdomain_entropy": 3.322,
         "subdomain_length": 10,
+        "bigram_rarity": 1.0,
+        "query_rate_hz": 0.125,
         "iat_jitter_ratio": 0.5353,
         "packet_size_stdev": 420.45,
         "ja3_anomaly": true
@@ -236,6 +268,8 @@
         "normalized_domain": "m4v8n2c6w1q9.net",
         "subdomain_entropy": 3.585,
         "subdomain_length": 12,
+        "bigram_rarity": 0.8,
+        "query_rate_hz": 0.146,
         "iat_jitter_ratio": 0.6475,
         "packet_size_stdev": 366.31,
         "ja3_anomaly": true
@@ -250,6 +284,8 @@
         "normalized_domain": "r7t3y9u5i2o8.org",
         "subdomain_entropy": 3.585,
         "subdomain_length": 12,
+        "bigram_rarity": 0.8,
+        "query_rate_hz": 0.115,
         "iat_jitter_ratio": 0.3861,
         "packet_size_stdev": 408.25,
         "ja3_anomaly": true
@@ -264,6 +300,8 @@
         "normalized_domain": "google.com",
         "subdomain_entropy": 1.918,
         "subdomain_length": 6,
+        "bigram_rarity": 0.8,
+        "query_rate_hz": 0.247,
         "iat_jitter_ratio": 1.3781,
         "packet_size_stdev": 533.48,
         "ja3_anomaly": false
@@ -278,6 +316,8 @@
         "normalized_domain": "trustlab.iitb.ac.in",
         "subdomain_entropy": 2.75,
         "subdomain_length": 8,
+        "bigram_rarity": 0.857,
+        "query_rate_hz": 0.14,
         "iat_jitter_ratio": 1.363,
         "packet_size_stdev": 498.21,
         "ja3_anomaly": false
@@ -292,6 +332,8 @@
         "normalized_domain": "github.com",
         "subdomain_entropy": 2.585,
         "subdomain_length": 6,
+        "bigram_rarity": 0.6,
+        "query_rate_hz": 0.284,
         "iat_jitter_ratio": 1.3686,
         "packet_size_stdev": 496.05,
         "ja3_anomaly": false
@@ -306,6 +348,8 @@
         "normalized_domain": "youtube.com",
         "subdomain_entropy": 2.522,
         "subdomain_length": 7,
+        "bigram_rarity": 0.667,
+        "query_rate_hz": 0.19,
         "iat_jitter_ratio": 1.2507,
         "packet_size_stdev": 396.99,
         "ja3_anomaly": false
@@ -320,6 +364,8 @@
         "normalized_domain": "google.com",
         "subdomain_entropy": 1.918,
         "subdomain_length": 6,
+        "bigram_rarity": 0.8,
+        "query_rate_hz": 0.108,
         "iat_jitter_ratio": 1.3412,
         "packet_size_stdev": 386.76,
         "ja3_anomaly": false
