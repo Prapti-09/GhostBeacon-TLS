@@ -18,7 +18,7 @@ A zero-payload network security engine that spots C2 malware callbacks, DGA doma
 • interactive_probe.py (Live Red-Team CLI): Enables real-time testing of custom domains, packet arrival timestamps, and byte-size sequences.
 
 
-## Version Evolution (V1 to V3)
+## Version Evolution (V1 to V4)
 
 
 ### Version 1 (V1) — Static Beacon & DNS Entropy Baseline
