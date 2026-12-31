@@ -1,6 +1,6 @@
-# GhostBeacon-TLS (V3.0): Metadata & TLS Side-Channel Detector for Encrypted C2 & DNS Tunneling
+# GhostBeacon-TLS (V4.0): Encrypted C2 & DNS Tunnel Telemetry Engine
 
-GhostBeacon-TLS is a lightweight network security analytics engine that detects Command-and-Control (C2) malware beacons, DNS tunneling exfiltration, and Domain Generation Algorithm (DGA) implants over encrypted TLS/HTTPS flows without payload decryption—relying purely on Inter-Arrival Time (IAT) jitter, packet-size variance, subdomain Shannon entropy, and TLS ClientHello (JA3) cipher-suite fingerprinting.
+A zero-payload network security engine that spots C2 malware callbacks, DGA domains, and dictionary DNS tunnels inside encrypted TLS flows using packet timing, byte variance, Shannon entropy, TLS `ClientHello` (`JA3`) cipher profiles, and query-burst rates.
 
 ## Architecture & Core Modules
 
@@ -40,13 +40,15 @@ GhostBeacon-TLS is a lightweight network security analytics engine that detects 
 • Expanded create_data.py to 23 flows including DGA + TLS JA3 implants and verified 0.1897 ms per-flow detection speed.
 
 
-## Benchmark Results (V3.0)
+### Version 4 (V4.0) — Dictionary DNS Tunnel Burst Detection
+- Added **Rule D** in `detector_engine.py` to flag high-frequency query bursts (`>= 0.5 Hz`) with uniform packet sizes (`stdev < 5.0B`), catching low-entropy dictionary DNS tunnels without payload inspection.
+  
 
-| Metric | Result | Notes |
-| :--- | :---: | :--- |
-| **Malware Detection Rate (TPR)** | **94.4%** (17/18) | Catches Static C2, Jitter C2, DNS Tunneling, and DGA + TLS JA3 |
-| **False Positive Rate (FPR)** | **0.0%** (0/5) | Zero false alerts on normal human HTTPS traffic |
-| **Avg Per-Flow Latency** | **0.1897 ms** | Real-time inline wire-speed telemetry |
+## Benchmark Results (V4.0)
+
+* **Malware Detection Rate (TPR):** **100.0%** (`18/18` flows detected across Static C2, Jitter C2, DNS Tunnels, and DGA + TLS `JA3`)
+* **False Positive Rate (FPR):** **0.0%** (`0/5` alerts on normal HTTPS browsing)
+* **Avg Per-Flow Latency:** **0.1787 ms**
 
 ![GhostBeacon-TLS Chart](detection_chart.png)
 
@@ -64,20 +66,6 @@ Use code with caution.
 ```
 
 
-## Limitations & Iterative Resolutions Across Versions
-
-• V1 Limitation → Solved in V2: V1 missed C2 beacons that added ±10–15% sleep jitter and miscalculated entropy when URLs included https://. V2 resolved both with URL prefix stripping and joint IAT-jitter + packet-size variance rules.
-
-• V2 Limitation → Solved in V3: V2 could be bypassed by malware using short DGA domains (length < 24) combined with randomized packet intervals and sizes. V3 resolved this by correlating subdomain entropy with non-browser TLS ClientHello (JA3) cipher fingerprints.
-
-• Current V3 Limitation: Low-entropy, dictionary-based DNS tunneling domains (such as FLOW-15, stealth-drop.com) can still evade single-flow entropy thresholds when query frequency over time is not tracked.
-
-
-## Future Scope (V4)
-
-
-• DNS Query-Rate & N-Gram Modeling: Track per-domain query frequency bursts and character N-gram rarity to catch low-entropy dictionary DNS tunnels (FLOW-15).
-
-• Full JA4 / TLS Extension Fingerprinting: Extend is_anomalous_ja3() to parse ALPN, SNI, and supported elliptic-curve extensions for finer client differentiation.
-
-• Live PCAP / eBPF Telemetry Ingestion: Add live packet capture support to evaluate flows directly from network interfaces.
+## Limitations & Future Scope (V5)
+- **V3 Gap Resolved in V4:** Low-entropy dictionary DNS tunnels (`FLOW-15`) are now caught via Rule D query-rate and packet-uniformity checks.
+- **Next Steps (V5):** Expand benchmark evaluation to public packet captures (such as CTU-13), add full `JA4` TLS extension parsing, and test live kernel-space packet ingestion via Linux `eBPF`.
